@@ -20,4 +20,10 @@ AI short-video creators, virtual-character operators, and small studios who need
 ## Disclaimer
 Method guidance for learning purposes. No guarantee of views, followers, or income. Create original work, label AI content where required, and only use faces/voices you own or are licensed for.
 
+## Buy / Support
+
+This skill is proprietary and licensed for use only — ownership is not transferred. To purchase a license, email **leishao251@gmail.com** with the product name "Quantified Video Prompt" and you will receive payment and delivery instructions. Derivative works are permitted under the proprietary license, subject to a 10% rights-holder share — see [`LICENSE-PROPRIETARY.md`](LICENSE-PROPRIETARY.md).
+
+购买授权请发邮件至 leishao251@gmail.com，注明产品名；专属授权、只授权使用，二次开发含 10% 权利方份额，见 LICENSE-PROPRIETARY.md。
+
 License: proprietary, use-only; derivative works subject to 10% rights-holder share — see `LICENSE-PROPRIETARY.md`. 专属授权，见 LICENSE-PROPRIETARY.md。
