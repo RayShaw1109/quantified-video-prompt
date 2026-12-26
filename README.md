@@ -22,8 +22,10 @@ Method guidance for learning purposes. No guarantee of views, followers, or inco
 
 ## Buy / Support
 
-This skill is proprietary and licensed for use only — ownership is not transferred. To purchase a license, email **leishao251@gmail.com** with the product name "Quantified Video Prompt" and you will receive payment and delivery instructions. Derivative works are permitted under the proprietary license, subject to a 10% rights-holder share — see [`LICENSE-PROPRIETARY.md`](LICENSE-PROPRIETARY.md).
+**Price: $9.90 USD (one-time).** [Buy Quantified Video Prompt](https://checkout.dodopayments.com/buy/pdt_0NutxQ2OYVQgOOmlAQ9iT?quantity=1)
 
-购买授权请发邮件至 leishao251@gmail.com，注明产品名；专属授权、只授权使用，二次开发含 10% 权利方份额，见 LICENSE-PROPRIETARY.md。
+After payment, email your order number to **leishao251@gmail.com** for delivery. This skill is proprietary and licensed for use only — ownership is not transferred. Derivative works are permitted under the proprietary license, subject to a 10% rights-holder share — see [`LICENSE-PROPRIETARY.md`](LICENSE-PROPRIETARY.md).
+
+价格 $9.90 美元（一次性）：[点此购买](https://checkout.dodopayments.com/buy/pdt_0NutxQ2OYVQgOOmlAQ9iT?quantity=1)。付款后把订单号发邮件至 leishao251@gmail.com 交付。专属授权、只授权使用，二次开发含 10% 权利方份额，见 LICENSE-PROPRIETARY.md。
 
 License: proprietary, use-only; derivative works subject to 10% rights-holder share — see `LICENSE-PROPRIETARY.md`. 专属授权，见 LICENSE-PROPRIETARY.md。
